@@ -6,6 +6,8 @@
 ![Category](https://img.shields.io/badge/Category-Laboratory-475569)
 ![Documentation](https://img.shields.io/badge/Documentation-PDF-DC2626)
 
+[Assignment report](Lab-02-Operating-Systems-Assignment.pdf) · [Lab notes](docs/LAB-02.md) · [Documentation standards](docs/LAB-GUIDELINES.md)
+
 ## Overview
 
 A dedicated repository for Operating Systems laboratory coursework, practical exercises and supporting technical documentation.
@@ -21,6 +23,10 @@ A dedicated repository for Operating Systems laboratory coursework, practical ex
 ```text
 Operating-Systems-Labs/
 ├── Lab-02-Operating-Systems-Assignment.pdf
+├── docs/
+│   ├── LAB-02.md
+│   └── LAB-GUIDELINES.md
+├── .gitignore
 └── README.md
 ```
 
@@ -29,6 +35,18 @@ Operating-Systems-Labs/
 - Connect operating systems theory with practical laboratory work.
 - Document implementation steps and observations.
 - Maintain reproducible source code and execution instructions as additional materials become available.
+
+## Reproducibility workflow
+
+```mermaid
+flowchart LR
+ A[Assignment objective] --> B[Implementation]
+ B --> C[Execution]
+ C --> D[Observe results]
+ D --> E[Document findings]
+```
+
+This is the intended laboratory workflow, not a claim that the current exercises have been executed.
 
 ## Project status
 
